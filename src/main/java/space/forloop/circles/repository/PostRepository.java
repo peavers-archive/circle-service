@@ -5,9 +5,12 @@ import org.springframework.stereotype.Repository;
 import reactor.core.publisher.Flux;
 import space.forloop.circles.domain.Post;
 
-/** @author Chris Turner (***REDACTED-EMAIL***) */
+/**
+ * @author Chris Turner (***REDACTED-EMAIL***)
+ */
 @Repository
 public interface PostRepository extends ReactiveMongoRepository<Post, String> {
 
-  Flux<Post> findAllByCircleIdOrderByCreatedDesc(String owner);
+    Flux<Post> findAllByCircleIdOrderByCreatedDesc(String owner);
+
 }

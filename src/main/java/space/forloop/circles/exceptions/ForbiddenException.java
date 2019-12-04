@@ -9,4 +9,6 @@ import org.springframework.web.bind.annotation.ResponseStatus;
  * @author Chris Turner (***REDACTED-EMAIL***)
  */
 @ResponseStatus(HttpStatus.FORBIDDEN)
-public class ForbiddenException extends RuntimeException {}
+public class ForbiddenException extends RuntimeException {
+
+}
